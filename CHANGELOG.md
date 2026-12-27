@@ -1,3 +1,10 @@
+## [2.21.23](https://github.com/pouyio/twiso/compare/v2.21.22...v2.21.23) (2026-12-27)
+
+
+### :bug:
+
+* add robots.txt ([1d29f61](https://github.com/pouyio/twiso/commit/1d29f6199679c326dc103f6c9e887ff49ee30a9a))
+
 ## [2.21.22](https://github.com/pouyio/twiso/compare/v2.21.21...v2.21.22) (2026-11-04)
 
 
